@@ -1,0 +1,6 @@
+{
+  "name": "FraudLens Analytics",
+  "description": "An intelligent machine learning-based system for real-time anomaly detection and risk mitigation in financial transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
